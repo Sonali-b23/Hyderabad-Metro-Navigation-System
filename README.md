@@ -84,6 +84,27 @@ The system uses efficient shortest-path algorithms like **Dijkstra’s Algorithm
 
 ---
 
+## Web Version and Tests
+
+The same route finder also runs in a browser, using only the JDK:
+
+```
+javac *.java
+java MetroServer
+```
+
+Then open `http://localhost:8080/`. See [README-web.md](README-web.md) for details.
+
+To run the tests:
+
+```
+java GraphMTest
+java JsonUtilTest
+java MetroServerTest
+```
+
+---
+
 ## Project Highlights
 
 * Accurate modeling of metro systems using weighted graphs
@@ -99,7 +120,7 @@ The system uses efficient shortest-path algorithms like **Dijkstra’s Algorithm
 * Real-time data integration (train timings, delays)
 * Fare calculation module
 * Multi-line interchange optimization
-* Mobile or web-based version
+* Mobile version
 
 ---
 
